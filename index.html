@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hope for Refugees Life - NGO</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bevan&family=Lora:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+    <script>
+      document.addEventListener('mousemove', (e) => {
+        const parallaxImages = document.querySelectorAll('.parallax-img');
+        const speed = -0.05; // Adjust speed for desired effect
+
+        parallaxImages.forEach(img => {
+          const x = (window.innerWidth - e.pageX * speed) / 100;
+          const y = (window.innerHeight - e.pageY * speed) / 100;
+          img.style.transform = `translateX(${x}px) translateY(${y}px)`;
+        });
+      });
+    </script>
+  </body>
+</html>
