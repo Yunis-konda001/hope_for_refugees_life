@@ -33,7 +33,7 @@ function App() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex justify-between h-16 items-center">
             <div className="flex-shrink-0 flex items-center">
-              <img src="/images/kk.png" alt="Hope for Refugees Logo" className="h-20 md:h-40 w-auto mr-2" />
+              <img src="/images/KK.png" alt="Hope for Refugees Logo" className="h-20 md:h-40 w-auto mr-2" />
               <h1 className="text-lg font-bold text-primary">Hope for Refugees</h1>
             </div>
 
